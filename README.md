@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://assets.den.dev/images/github/personal/header-dark.webp">
-  <img alt="Three clay figures leaning over a line" src="https://assets.den.dev/images/github/personal/header-light.webp" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://assets.den.dev/images/github/personal/header-dark-2.webp">
+  <img alt="Three clay figures leaning over a line" src="https://assets.den.dev/images/github/personal/header-light-2.webp" width="100%">
 </picture>
 
 ## Hi, I'm Den 👋
